@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Tienda de Descuidos | Acceso VIP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+        body { font-family: 'Montserrat', sans-serif; background-color: #080808; color: #f0f0f0; overflow-x: hidden; }
+        
+        .product-card { 
+            background: linear-gradient(145deg, #121212, #1a1a1a);
+            border: 1px solid #222;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .product-card:hover { 
+            border-color: #ff0055;
+            box-shadow: 0 20px 40px rgba(255, 0, 85, 0.15);
+            transform: scale(1.02);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #ff0055, #ff5e00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-main {
+            background: linear-gradient(90deg, #ff0055 0%, #ff5e00 100%);
+            transition: all 0.3s ease;
+        }
+
+        /* Lógica de Secciones */
+        .page-section { display: none; }
+        .page-section.active { display: block; animation: fadeIn 0.4s ease; }
+
+        /* Estilos del Modal */
+        .modal { 
+            display: none; 
+            position: fixed; 
+            inset: 0; 
+            background: rgba(0,0,0,0.9); 
+            backdrop-filter: blur(10px); 
+            z-index: 100; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 20px; 
+        }
+        .modal.active { display: flex; }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        .step-number {
+            background: linear-gradient(135deg, #ff0055, #ff5e00);
+            width: 40px; height: 40px;
+            display: flex; align-items: center; justify-content: center;
+            border-radius: 12px; font-weight: 900;
+        }
+    </style>
+</head>
+<body class="py-10 px-4 md:px-0">
+
+    <main id="home" class="page-section active max-w-5xl mx-auto">
+        <header class="text-center mb-16">
+            <h1 class="text-5xl md:text-7xl font-black text-gradient mb-4 italic tracking-tighter uppercase">Tienda de Descuidos</h1>
+            <p class="text-gray-400 text-lg max-w-xl mx-auto mb-8 font-light italic">Contenido exclusivo, acceso directo y metas de comunidad.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://t.me/+kPSmtKmFStdiOWMx" target="_blank" class="bg-white/5 border border-white/10 px-6 py-3 rounded-2xl hover:bg-white/10 transition flex items-center gap-2">
+                    <i class="fab fa-telegram-plane text-blue-400"></i> Canal Oficial
+                </a>
+                <a href="https://t.me/+PQ0XS8J5cJA2ZDUx" target="_blank" class="bg-white/5 border border-white/10 px-6 py-3 rounded-2xl hover:bg-white/10 transition flex items-center gap-2">
+                    <i class="fas fa-users text-blue-400"></i> Grupo Oficial
+                </a>
+                <button onclick="showPage('tutorial')" class="bg-blue-600/20 border border-blue-500/30 text-blue-400 px-6 py-3 rounded-2xl hover:bg-blue-600/40 transition flex items-center gap-2 font-bold">
+                    <i class="fas fa-book-open"></i> ¿Cómo Comprar?
+                </button>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-20">
+            <div class="product-card rounded-[40px] p-8 flex flex-col justify-between">
+                <div>
+                    <div class="w-16 h-16 bg-red-600/20 rounded-2xl flex items-center justify-center text-red-500 mb-6 text-2xl">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h2 class="text-3xl font-black mb-4 uppercase">Grupo VIP Telegram</h2>
+                    <p class="text-gray-400 leading-relaxed mb-6">Obtén acceso total e inmediato a nuestro grupo privado. Pagos procesados vía Ko-fi o por interno.</p>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-300">
+                        <li class="flex items-center gap-2 text-green-400"><i class="fas fa-check-circle"></i> Acceso Vitalicio</li>
+                        <li class="flex items-center gap-2 text-green-400"><i class="fas fa-check-circle"></i> Contenido Sin Censura</li>
+                    </ul>
+                </div>
+                <div class="space-y-3">
+                    <a href="https://ko-fi.com/summary/9b37ff90-e5b9-4f89-8afc-771d752205dd" target="_blank" class="btn-main w-full py-5 rounded-2xl font-black text-center block text-xl shadow-xl hover:opacity-90">COMPRAR AHORA</a>
+                    <a href="https://ko-fi.com/s/a1ddb795f3" target="_blank" class="w-full py-4 rounded-2xl border border-white/10 font-bold text-center block hover:bg-white/5 text-gray-400">Ver Detalles</a>
+                </div>
+            </div>
+
+            <div class="product-card rounded-[40px] p-8 flex flex-col justify-between border-blue-500/20">
+                <div>
+                    <div class="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center text-blue-500 mb-6 text-2xl">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h2 class="text-3xl font-black mb-4 uppercase">Meta Especial</h2>
+                    <p class="text-gray-400 leading-relaxed mb-6">Donaciones para liberar contenido exclusivo masivo. Cada aporte ayuda a la comunidad.</p>
+                    <div class="bg-white/5 rounded-2xl p-6 mb-6">
+                        <div class="flex justify-between text-xs mb-3 font-bold text-blue-400 tracking-widest">
+                            <span>PROGRESO</span>
+                            <span>KO-FI GOAL</span>
+                        </div>
+                        <div class="w-full bg-gray-800 h-3 rounded-full overflow-hidden">
+                            <div class="bg-blue-500 h-full animate-pulse" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://ko-fi.com/descuidoswallet/goal?g=0" target="_blank" class="bg-blue-600 hover:bg-blue-700 w-full py-5 rounded-2xl font-black text-center block text-lg transition">CONTRIBUIR A LA META</a>
+            </div>
+        </div>
+
+        <footer class="text-center py-10 border-t border-white/5">
+            <div class="flex flex-wrap justify-center gap-8 mb-8">
+                <button onclick="toggleModal('terms')" class="text-gray-500 hover:text-white text-xs font-bold uppercase tracking-widest underline">Términos y Condiciones</button>
+                <a href="https://t.me/mr_blood_thirsty" target="_blank" class="text-gray-500 hover:text-white text-xs font-bold uppercase tracking-widest italic flex items-center gap-2">
+                    <i class="fab fa-telegram-plane"></i> @mr_blood_thirsty
+                </a>
+            </div>
+            <p class="text-gray-800 text-[10px] font-black tracking-[0.4em]">© 2026 PRIVACY FIRST</p>
+        </footer>
+    </main>
+
+    <section id="tutorial" class="page-section max-w-3xl mx-auto">
+        <button onclick="showPage('home')" class="mb-10 text-gray-400 hover:text-white flex items-center gap-2 font-bold">
+            <i class="fas fa-arrow-left"></i> VOLVER A LA TIENDA
+        </button>
+        <h2 class="text-4xl font-black mb-10 text-gradient uppercase italic">Guía de Compra</h2>
+        <div class="space-y-6">
+            <div class="product-card p-8 rounded-[32px] flex gap-6 items-start">
+                <div class="step-number text-white">1</div>
+                <div><h3 class="font-bold text-lg">Haz click en Comprar</h3><p class="text-gray-400">Serás enviado a Ko-fi, nuestra plataforma de pagos segura.</p></div>
+            </div>
+            <div class="product-card p-8 rounded-[32px] flex gap-6 items-start">
+                <div class="step-number text-white">2</div>
+                <div><h3 class="font-bold text-lg">Paga con Tarjeta o PayPal</h3><p class="text-gray-400">Ingresa tus datos. Es discreto y seguro.</p></div>
+            </div>
+            <div class="product-card p-8 rounded-[32px] flex gap-6 items-start">
+                <div class="step-number text-white">3</div>
+                <div><h3 class="font-bold text-lg">Acceso Automático</h3><p class="text-gray-400">Tras el pago, Ko-fi te entregará el link del grupo VIP de inmediato.</p></div>
+            </div>
+            <p><strong class="text-white uppercase">Importante:</strong> Tras completar la compra, haz clic en el botón de acceso que aparecerá debajo del producto o revisa tu Gmail para obtener el enlace.</p>
+        </div>
+    </section>
+
+    <div id="terms" class="modal">
+        <div class="bg-gray-900 border border-gray-800 p-8 md:p-12 rounded-[40px] max-w-2xl w-full relative">
+            <button onclick="toggleModal('terms')" class="absolute top-6 right-6 text-gray-500 hover:text-white text-2xl">&times;</button>
+            <h3 class="text-3xl font-black text-gradient italic mb-6 uppercase tracking-tighter">Términos y Condiciones</h3>
+            <div class="text-gray-400 text-sm space-y-4 max-h-[50vh] overflow-y-auto pr-4 leading-relaxed">
+                <p><strong class="text-white uppercase">1. Naturaleza del Contenido:</strong> Al adquirir el acceso, confirmas ser mayor de edad en tu jurisdicción legal. El contenido es exclusivo para adultos.</p>
+                <p><strong class="text-white uppercase">2. Prohibición de Reventa:</strong> Queda estrictamente prohibida la redistribución, reventa o compartición de los enlaces de acceso. El incumplimiento resultará en ban inmediato sin reembolso.</p>
+                <p><strong class="text-white uppercase">3. Política de Reembolsos:</strong> Debido a la naturaleza digital del producto (acceso inmediato), no se realizan reembolsos una vez procesada la compra en Ko-fi.</p>
+                <p><strong class="text-white uppercase">4. Responsabilidad:</strong> El usuario es responsable de mantener la confidencialidad de sus datos de acceso.</p>
+            </div>
+            <button onclick="toggleModal('terms')" class="mt-8 w-full bg-white text-black py-4 rounded-2xl font-black uppercase text-sm hover:bg-gray-200 transition">Entendido</button>
+        </div>
+    </div>
+
+    <script>
+        // Función para cambiar entre Home y Tutorial
+        function showPage(pageId) {
+            document.querySelectorAll('.page-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        // Función para el Modal de Términos
+        function toggleModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.toggle('active');
+            // Bloquear scroll del body cuando el modal está abierto
+            document.body.style.overflow = modal.classList.contains('active') ? 'hidden' : 'auto';
+        }
+
+        // Cerrar modal al hacer clic fuera del contenido
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+    </script>
+</body>
+</html>
